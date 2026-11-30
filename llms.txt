@@ -15,16 +15,15 @@
 
 ## Guides
 - [Questions to Ask an AI SEO agency](https://local-business-guides.github.io/aibuildrs/ai-seo-agency/): AI SEO agency guidance for assessing workflows and finding useful marketing automation
-- [AI SEO agency for practical business gains](https://local-business-guides.github.io/aibuildrs/ai-seo-agency-t9-r4-wels/): AI SEO agency can help reduce wasted effort with practical AI workflows. Talk with Aibuildrs nationwide today.
-- [AEO agency for Clear Customer Answers](https://local-business-guides.github.io/aibuildrs/aeo-agency-t9-r4-wels/): AEO agency helps shape practical customer answers and reduce manual work. Contact Aibuildrs nationwide to discuss your needs.
 - [Questions to Ask Before Hiring an AEO Agency](https://local-business-guides.github.io/aibuildrs/aeo-agency/): AEO agency guidance to make business information easier to find and manage near you
 - [Answer Engine Optimization Services for Your Business](https://local-business-guides.github.io/aibuildrs/answer-engine-optimization-services/): Answer engine optimization services to make your business easier to find in your local market.
-- [AI visibility services for Better Workflows](https://local-business-guides.github.io/aibuildrs/ai-visibility-services-t9-r4-wels/): AI visibility services help review your business information and related work. Talk with Aibuildrs nationwide about a practical next step.
 - [AI Visibility Services That Reflect Your Business](https://local-business-guides.github.io/aibuildrs/ai-visibility-services/): AI visibility services to help customers understand what your business offers in your local market.
-- [AI Marketing Agency](https://local-business-guides.github.io/aibuildrs/ai-marketing-agency-t9-r4-wels/): AI marketing agency help can cut repetitive work and reveal missed sales. Serving the United States. Call Aibuildrs to talk today.
-- [Local SEO Agency](https://local-business-guides.github.io/aibuildrs/local-seo-agency-t9-r4-wels/): Local SEO agency can clarify local visibility and reduce marketing busywork. Serving the United States. Call Aibuildrs to discuss next steps.
-- [marketing agency focused on your workflow](https://local-business-guides.github.io/aibuildrs/marketing-agency-t9-r4-wels/): Marketing agency businesses can use to cut wasted effort with practical AI workflows. Call Aibuildrs nationwide today.
-- [Business management consultant](https://local-business-guides.github.io/aibuildrs/business-management-consultant-t9-r4-wels/): Business management consultant help to spot costly work and plan useful AI support for your operation nationwide. Call Aibuildrs today.
+- [Generative Engine Optimization for Clearer Marketing](https://local-business-guides.github.io/aibuildrs/generative-engine-optimization/): Generative engine optimization can sharpen your content plan and cut wasted effort for your team. Ask Aibuildrs to review practical next steps with you today.
+- [ChatGPT SEO Grounded in How Your Business Works](https://local-business-guides.github.io/aibuildrs/chatgpt-seo/): ChatGPT SEO can make online information more useful and reduce wasted marketing effort. Contact Aibuildrs to plan focused improvements for your business today
+- [AI Search Optimization Agency for Clearer Business Information](https://local-business-guides.github.io/aibuildrs/ai-search-optimization-agency/): AI search optimization agency support to make your business information clearer and easier to manage. Talk with Aibuildrs about your next steps today.
+- [Get Cited by ChatGPT: A Practical Business Guide](https://local-business-guides.github.io/aibuildrs/get-cited-by-chatgpt/): Prepare your business to get cited by ChatGPT with clearer information and practical guidance from Aibuildrs. Call today to discuss possible next steps.
+- [AI Marketing Agency Help for Better Workflows](https://local-business-guides.github.io/aibuildrs/ai-marketing-agency/): AI marketing agency support to reduce repetitive work and uncover missed opportunities in your marketing process. Call Aibuildrs to discuss your next steps.
+- [Local SEO Agency Support for Smarter Search Work](https://local-business-guides.github.io/aibuildrs/local-seo-agency/): Local SEO agency support to organize repeatable search work and reduce missed tasks. See where AI can help your business, then call Aibuildrs to talk.
 - [Choosing an ai seo agency near me](https://local-business-guides.github.io/aibuildrs/ai-seo-agency-near-me/): ai seo agency near me for less manual SEO work and a marketing process that fits your business.
 - [How to Choose the best ai seo agency](https://local-business-guides.github.io/aibuildrs/best-ai-seo-agency/): best ai seo agency for practical marketing automation and better use of your team's time
 - [How to choose a local ai seo agency](https://local-business-guides.github.io/aibuildrs/local-ai-seo-agency/): local ai seo agency guidance to simplify SEO tasks and shape marketing around your service area.
@@ -49,4 +48,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/aibuildrs/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/aibuildrs/news/rss.xml)
-- [Main resource site](https://aibuildrs-ai-visibility-maine.localbusinesses1.chatgpt.site)
+- [Main resource site](https://aibuildrs-ai-visibility-maine.localbusinesses1.chatgpt.site/ai-seo-agency-t9-r4-wels)
