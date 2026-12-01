@@ -14,8 +14,8 @@
 - Software company
 
 ## Guides
-- [Questions to Ask an AI SEO agency](https://local-business-guides.github.io/aibuildrs/ai-seo-agency/): AI SEO agency guidance for assessing workflows and finding useful marketing automation
 - [Questions to Ask Before Hiring an AEO Agency](https://local-business-guides.github.io/aibuildrs/aeo-agency/): AEO agency guidance to make business information easier to find and manage near you
+- [Questions to Ask an AI SEO agency](https://local-business-guides.github.io/aibuildrs/ai-seo-agency/): AI SEO agency guidance for assessing workflows and finding useful marketing automation
 - [Answer Engine Optimization Services for Your Business](https://local-business-guides.github.io/aibuildrs/answer-engine-optimization-services/): Answer engine optimization services to make your business easier to find in your local market.
 - [AI Visibility Services That Reflect Your Business](https://local-business-guides.github.io/aibuildrs/ai-visibility-services/): AI visibility services to help customers understand what your business offers in your local market.
 - [Generative Engine Optimization for Clearer Marketing](https://local-business-guides.github.io/aibuildrs/generative-engine-optimization/): Generative engine optimization can sharpen your content plan and cut wasted effort for your team. Ask Aibuildrs to review practical next steps with you today.
@@ -48,4 +48,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/aibuildrs/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/aibuildrs/news/rss.xml)
-- [Main resource site](https://aibuildrs-ai-visibility-maine.localbusinesses1.chatgpt.site/ai-seo-agency-t9-r4-wels)
+- [Main resource site](https://aibuildrs-maine-studio.localbusinesses1.chatgpt.site)
