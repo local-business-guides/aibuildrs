@@ -48,4 +48,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/aibuildrs/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/aibuildrs/news/rss.xml)
-- [Main resource site](https://aibuildrs-maine-studio.localbusinesses1.chatgpt.site)
+- [Main resource site](https://aibuildrs-aeo.localbusinesses1.chatgpt.site)
