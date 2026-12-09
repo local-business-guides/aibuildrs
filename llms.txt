@@ -14,8 +14,8 @@
 - Software company
 
 ## Guides
-- [Questions to Ask Before Hiring an AEO Agency](https://local-business-guides.github.io/aibuildrs/aeo-agency/): AEO agency guidance to make business information easier to find and manage near you
 - [Questions to Ask an AI SEO agency](https://local-business-guides.github.io/aibuildrs/ai-seo-agency/): AI SEO agency guidance for assessing workflows and finding useful marketing automation
+- [Questions to Ask Before Hiring an AEO Agency](https://local-business-guides.github.io/aibuildrs/aeo-agency/): AEO agency guidance to make business information easier to find and manage near you
 - [Answer Engine Optimization Services for Your Business](https://local-business-guides.github.io/aibuildrs/answer-engine-optimization-services/): Answer engine optimization services to make your business easier to find in your local market.
 - [AI Visibility Services That Reflect Your Business](https://local-business-guides.github.io/aibuildrs/ai-visibility-services/): AI visibility services to help customers understand what your business offers in your local market.
 - [Generative Engine Optimization for Clearer Marketing](https://local-business-guides.github.io/aibuildrs/generative-engine-optimization/): Generative engine optimization can sharpen your content plan and cut wasted effort for your team. Ask Aibuildrs to review practical next steps with you today.
@@ -32,6 +32,7 @@
 - [Choose a Marketing Agency That Fits Your Business](https://local-business-guides.github.io/aibuildrs/marketing-agency/): Marketing agency support to reduce busywork and make better use of AI near you
 
 ## Newsroom
+- [Businesses Weighing AI SEO Agencies Get Aibuildrs’ T9 R4 WELS Update](https://local-business-guides.github.io/aibuildrs/news/2026-12-09-businesses-weighing-ai-seo-agencies-get-aibuildrs/): Aibuildrs shared new information about AI SEO agency T9 R4 WELS, with related video and audio available on YouTube, as a podcast and on SoundCloud. (2026-12-09)
 - [Aibuildrs Shares Local SEO Information for](https://local-business-guides.github.io/aibuildrs/news/2026-11-17-aibuildrs-shares-local-seo-information-for-t9-r4/): Aibuildrs has published information about local SEO agency in a YouTube video, a podcast episode and on SoundCloud. (2026-11-17)
 - [Aibuildrs Shares New Information on AI Marketing Agency](https://local-business-guides.github.io/aibuildrs/news/2026-11-16-aibuildrs-shares-new-information-on-ai-marketing/): Aibuildrs has shared information about its AI-focused business approach in a YouTube video, a podcast episode and a SoundCloud audio version. (2026-11-16)
 - [Aibuildrs Posts AI Visibility Services Material for](https://local-business-guides.github.io/aibuildrs/news/2026-11-16-aibuildrs-posts-ai-visibility-services-material/): Aibuildrs has published information about its AI visibility services, with a YouTube video, a podcast episode and a SoundCloud audio version. (2026-11-16)
@@ -48,4 +49,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/aibuildrs/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/aibuildrs/news/rss.xml)
-- [Main resource site](https://aibuildrs-aeo.localbusinesses1.chatgpt.site)
+- [Main resource site](https://aibuildrs-ai-visibility-maine.localbusinesses1.chatgpt.site)
